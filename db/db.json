@@ -1,0 +1,60 @@
+{
+  "users": [
+    {
+      "id": "35ed",
+      "name": "hassan",
+      "email": "hassannasir6321@gmail.com",
+      "password": "12345678"
+    },
+    {
+      "id": "9139",
+      "name": "asdhf",
+      "email": "askljdf@gmail.com",
+      "password": "12345678"
+    },
+    {
+      "id": "fc1a",
+      "name": "faheem",
+      "email": "faheem@gmail.com",
+      "password": "12345678"
+    },
+    {
+      "id": "1249",
+      "name": "fahim",
+      "email": "hassanansir6321@gmail.com",
+      "password": "probro007"
+    }
+  ],
+  "resturent": [
+    {
+      "id": "9139",
+      "name": "KFC",
+      "contact": "03175458933",
+      "address": "Sahiwal"
+    },
+    {
+      "id": "9139",
+      "name": "Mcdonlond",
+      "contact": "03175458933",
+      "address": "Sahiwal"
+    },
+    {
+      "id": "5c7f",
+      "name": "Kabbishi ",
+      "contact": "031113434534",
+      "address": "Garden town Sahiwal"
+    },
+    {
+      "id": "f7da",
+      "name": "Bulbul hotel ",
+      "contact": "037547837843",
+      "address": "sadar bazar high street "
+    },
+    {
+      "name": "Faheem tikka",
+      "contact": "03234535",
+      "address": "sahiwal",
+      "id": "5c38"
+    }
+  ]
+}
